@@ -1,0 +1,68 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f9fafb;
+}
+
+.app-header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 12px 24px;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  gap: 12px;
+}
+
+.clear-button,
+.logout-button {
+  padding: 8px 16px;
+  border: 1px solid #d1d5db;
+  background: white;
+  color: #374151;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.clear-button:hover {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+.logout-button {
+  background: #ef4444;
+  color: white;
+  border-color: #ef4444;
+}
+
+.logout-button:hover {
+  background: #dc2626;
+  border-color: #dc2626;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .app {
+    background: #0f172a;
+  }
+  
+  .app-header {
+    background: #111827;
+    border-bottom-color: #374151;
+  }
+  
+  .clear-button {
+    background: #1f2937;
+    color: #e5e7eb;
+    border-color: #374151;
+  }
+  
+  .clear-button:hover {
+    background: #374151;
+    border-color: #4b5563;
+  }
+}
